@@ -12,3 +12,4 @@ Solutions of all AoC 2025 problems in different languages (warning: it sure as h
 - Day 9: Julia
 - Day 10: Java
 - Day 11: Clojure
+- Day 12: C
